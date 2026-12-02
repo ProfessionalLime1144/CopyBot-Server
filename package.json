@@ -1,0 +1,17 @@
+{
+  "name": "copybot-render-wallet-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "scripts": {
+    "start": "node scripts/render-wallet-monitor.mjs"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "1.14.3",
+    "@triton-one/yellowstone-grpc": "1.4.1",
+    "bs58": "5.0.0"
+  }
+}
